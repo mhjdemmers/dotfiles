@@ -24,7 +24,7 @@ hl.monitor({
 
 local terminal    = "ghostty"
 local fileManager = "ghostty -e yazi"
-local menu        = "rofi -show drun"
+local menu        = "vicinae toggle"  -- rofi -show drun is still installed as a fallback
 local browser     = "firefox"
 
 

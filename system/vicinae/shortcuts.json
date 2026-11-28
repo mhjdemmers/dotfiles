@@ -1,0 +1,172 @@
+[
+  {
+    "id": "sct_google",
+    "name": "Search Google",
+    "icon": "icon://favicon/www.google.com",
+    "url": "https://www.google.com/search?q={query}",
+    "app": "default",
+    "openCount": 0,
+    "createdAt": 1795867200,
+    "updatedAt": 1795867200
+  },
+  {
+    "id": "sct_youtube",
+    "name": "Search YouTube",
+    "icon": "icon://favicon/www.youtube.com",
+    "url": "https://www.youtube.com/results?search_query={query}",
+    "app": "default",
+    "openCount": 0,
+    "createdAt": 1795867200,
+    "updatedAt": 1795867200
+  },
+  {
+    "id": "sct_github",
+    "name": "Search GitHub",
+    "icon": "icon://favicon/github.com",
+    "url": "https://github.com/search?q={query}",
+    "app": "default",
+    "openCount": 0,
+    "createdAt": 1795867200,
+    "updatedAt": 1795867200
+  },
+  {
+    "id": "sct_stackoverflow",
+    "name": "Search Stack Overflow",
+    "icon": "icon://favicon/stackoverflow.com",
+    "url": "https://stackoverflow.com/search?q={query}",
+    "app": "default",
+    "openCount": 0,
+    "createdAt": 1795867200,
+    "updatedAt": 1795867200
+  },
+  {
+    "id": "sct_wikipedia",
+    "name": "Search Wikipedia",
+    "icon": "icon://favicon/en.wikipedia.org",
+    "url": "https://en.wikipedia.org/wiki/Special:Search?search={query}",
+    "app": "default",
+    "openCount": 0,
+    "createdAt": 1795867200,
+    "updatedAt": 1795867200
+  },
+  {
+    "id": "sct_scholar",
+    "name": "Search Google Scholar",
+    "icon": "icon://favicon/scholar.google.com",
+    "url": "https://scholar.google.com/scholar?q={query}",
+    "app": "default",
+    "openCount": 0,
+    "createdAt": 1795867200,
+    "updatedAt": 1795867200
+  },
+  {
+    "id": "sct_maps",
+    "name": "Search Google Maps",
+    "icon": "icon://favicon/maps.google.com",
+    "url": "https://www.google.com/maps/search/{query}",
+    "app": "default",
+    "openCount": 0,
+    "createdAt": 1795867200,
+    "updatedAt": 1795867200
+  },
+  {
+    "id": "sct_images",
+    "name": "Search Google Images",
+    "icon": "icon://favicon/www.google.com",
+    "url": "https://www.google.com/search?tbm=isch&q={query}",
+    "app": "default",
+    "openCount": 0,
+    "createdAt": 1795867200,
+    "updatedAt": 1795867200
+  },
+  {
+    "id": "sct_translate",
+    "name": "Search Google Translate",
+    "icon": "icon://favicon/translate.google.com",
+    "url": "https://translate.google.com/?sl=auto&tl=en&text={query}",
+    "app": "default",
+    "openCount": 0,
+    "createdAt": 1795867200,
+    "updatedAt": 1795867200
+  },
+  {
+    "id": "sct_wolframalpha",
+    "name": "Search WolframAlpha",
+    "icon": "icon://favicon/www.wolframalpha.com",
+    "url": "https://www.wolframalpha.com/input/?i={query}",
+    "app": "default",
+    "openCount": 0,
+    "createdAt": 1795867200,
+    "updatedAt": 1795867200
+  },
+  {
+    "id": "sct_perplexity",
+    "name": "Search Perplexity",
+    "icon": "icon://favicon/www.perplexity.ai",
+    "url": "https://www.perplexity.ai/search?q={query}",
+    "app": "default",
+    "openCount": 0,
+    "createdAt": 1795867200,
+    "updatedAt": 1795867200
+  },
+  {
+    "id": "sct_chatgpt",
+    "name": "Search ChatGPT",
+    "icon": "icon://favicon/chatgpt.com",
+    "url": "https://chatgpt.com/?q={query}",
+    "app": "default",
+    "openCount": 0,
+    "createdAt": 1795867200,
+    "updatedAt": 1795867200
+  },
+  {
+    "id": "sct_claude",
+    "name": "Search Claude",
+    "icon": "icon://favicon/claude.ai",
+    "url": "https://claude.ai/new?q={query}",
+    "app": "default",
+    "openCount": 0,
+    "createdAt": 1795867200,
+    "updatedAt": 1795867200
+  },
+  {
+    "id": "sct_myanimelist",
+    "name": "Search MyAnimeList",
+    "icon": "icon://favicon/myanimelist.net",
+    "url": "https://myanimelist.net/search/all?q={query}",
+    "app": "default",
+    "openCount": 0,
+    "createdAt": 1795867200,
+    "updatedAt": 1795867200
+  },
+  {
+    "id": "sct_jisho",
+    "name": "Search Jisho",
+    "icon": "icon://favicon/jisho.org",
+    "url": "https://jisho.org/search/{query}",
+    "app": "default",
+    "openCount": 0,
+    "createdAt": 1795867200,
+    "updatedAt": 1795867200
+  },
+  {
+    "id": "sct_goodreads",
+    "name": "Search Goodreads",
+    "icon": "icon://favicon/www.goodreads.com",
+    "url": "https://www.goodreads.com/search?q={query}",
+    "app": "default",
+    "openCount": 0,
+    "createdAt": 1795867200,
+    "updatedAt": 1795867200
+  },
+  {
+    "id": "sct_duckduckgo",
+    "name": "Search DuckDuckGo",
+    "icon": "icon://favicon/duckduckgo.com",
+    "url": "https://duckduckgo.com/?q={query}",
+    "app": "default",
+    "openCount": 0,
+    "createdAt": 1795867200,
+    "updatedAt": 1795867200
+  }
+]

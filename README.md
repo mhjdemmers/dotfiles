@@ -40,6 +40,22 @@ SDDM with the [SilentSDDM](https://github.com/uiriansan/SilentSDDM) theme in Ros
 Re-run `install.sh` after a `sddm-silent-theme` update, or to change the login wallpaper
 (`install.sh path/to/image`).
 
+## Launcher
+
+[Vicinae](https://github.com/vicinaehq/vicinae) on Super+Space, set up like Flow Launcher:
+apps, calculator and power commands without a keyword, web search keywords (`g`, `yt`, `gh`, `so`,
+`wiki`, `cl`, ...) and Google as the fallback when nothing matches.
+
+    yay -S vicinae-bin
+    mkdir -p ~/.local/share/vicinae/shortcuts
+    cp ~/dotfiles/system/vicinae/shortcuts.json ~/.local/share/vicinae/shortcuts/
+    stow --no-folding vicinae
+    systemctl --user enable --now vicinae
+
+The search engines (`system/vicinae/shortcuts.json`) are copied instead of stowed, because
+Vicinae updates usage counts in that file every time you use one. Their keywords live in
+`settings.json`.
+
 ## Notes
 
 - `hyprland.lua` uses the Lua config format (Hyprland 0.55+). Colors live in
