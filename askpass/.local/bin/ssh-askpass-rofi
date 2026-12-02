@@ -1,0 +1,7 @@
+#!/bin/sh
+# SSH_ASKPASS helper: when an app without a terminal (like Obsidian's git sync) needs the
+# SSH key, ssh runs this to ask for the passphrase in rofi. With "AddKeysToAgent yes" in
+# ~/.ssh/config the key then stays in the agent for the rest of the session.
+# $1 is ssh's prompt text, e.g. "Enter passphrase for key '/home/mareno/.ssh/id_ed25519':"
+exec rofi -dmenu -password -p "SSH" -mesg "${1:-Passphrase}" \
+    -theme-str 'listview { enabled: false; } entry { placeholder: "Passphrase"; }'

@@ -1,0 +1,13 @@
+# Plain OpenSSH agent for the whole session (socket path is set in uwsm/.config/uwsm/env).
+# Replaces gcr-ssh-agent, which on Hyprland refuses locked keys instead of letting ssh
+# fall back to SSH_ASKPASS (rofi).
+[Unit]
+Description=SSH key agent
+
+[Service]
+Type=simple
+Environment=SSH_AUTH_SOCK=%t/ssh-agent.socket
+ExecStart=/usr/bin/ssh-agent -D -a $SSH_AUTH_SOCK
+
+[Install]
+WantedBy=default.target

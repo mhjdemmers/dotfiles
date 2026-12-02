@@ -1,5 +1,9 @@
 # Environment for the uwsm-managed Hyprland session (read by every app, not just shells).
 
-# Use the gcr ssh-agent (from gnome-keyring), so apps like Obsidian can use the
-# unlocked SSH key instead of asking for the passphrase on every git pull/push.
-export SSH_AUTH_SOCK="$XDG_RUNTIME_DIR/gcr/ssh"
+# Session-wide ssh-agent (systemd/.config/systemd/user/ssh-agent.service), so apps like
+# Obsidian can use the unlocked SSH key instead of asking on every git pull/push.
+export SSH_AUTH_SOCK="$XDG_RUNTIME_DIR/ssh-agent.socket"
+
+# When an app without a terminal needs the SSH key, ask for the passphrase in rofi
+# (askpass/.local/bin/ssh-askpass-rofi). Terminals keep asking in the terminal itself.
+export SSH_ASKPASS="$HOME/.local/bin/ssh-askpass-rofi"

@@ -56,6 +56,19 @@ The search engines (`system/vicinae/shortcuts.json`) are copied instead of stowe
 Vicinae updates usage counts in that file every time you use one. Their keywords live in
 `settings.json`.
 
+## SSH agent
+
+One ssh-agent for the whole session, so GUI apps (Obsidian's git sync) can use the SSH key too.
+The first app that needs the key after login asks for the passphrase once: terminals in the
+terminal, GUI apps in rofi (`ssh-askpass-rofi`).
+
+    stow uwsm
+    stow --no-folding askpass systemd
+    systemctl --user daemon-reload
+    systemctl --user enable --now ssh-agent.service
+
+Add `AddKeysToAgent yes` to `~/.ssh/config` so the key stays in the agent after the first use.
+
 ## Notes
 
 - `hyprland.lua` uses the Lua config format (Hyprland 0.55+). Colors live in
