@@ -19,7 +19,7 @@
   --bg-selected: #c4a7e7;                       /* iris */
 
   --border: 2px solid var(--noti-border-color);
-  --border-radius: 10px;
+  --border-radius: 0px;
 
   --font-size-body: 14px;
   --font-size-summary: 15px;

@@ -26,7 +26,8 @@
       },
       "layer_shell": {
          "keyboard_interactivity": "on_demand"
-      }
+      },
+      "rounding": 0
    },
    "favorites": [],
    "fallbacks": [

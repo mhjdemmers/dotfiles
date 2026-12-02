@@ -38,7 +38,7 @@ configuration {
 
 window {
     width:            600px;
-    border-radius:    16px;
+    border-radius:    0px;
     border:           2px solid;
     border-color:     @iris;
     background-color: @base;
@@ -54,7 +54,7 @@ mainbox {
 inputbar {
     children:         [ prompt, entry ];
     background-color: @overlay;
-    border-radius:    12px;
+    border-radius:    0px;
     padding:          10px 14px;
     spacing:          10px;
 }
@@ -83,7 +83,7 @@ listview {
 element {
     padding:       8px 12px;
     spacing:       12px;
-    border-radius: 10px;
+    border-radius: 0px;
     cursor:        pointer;
 }
 
@@ -128,7 +128,7 @@ element-icon, element-text {
 
 message {
     background-color: @overlay;
-    border-radius:    12px;
+    border-radius:    0px;
     padding:          10px 14px;
 }
 

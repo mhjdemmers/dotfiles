@@ -1,175 +1,83 @@
+/* waybar: sharp and flat, matching the Hyprland windows (square, 2px border, iris accent) */
 @import "rose-pine.css";
-/* @import "rose-pine-dawn.css"; */
-/* @import "macchiato.css"; */
+
 * {
-  font-family: "JetBrainsMono Nerd Font", Roboto, Helvetica, Arial, sans-serif;
-  font-size: 16px;
+  font-family: "JetBrainsMono Nerd Font";
+  font-size: 13px;
+  min-height: 0;
+  border: none;
+  border-radius: 0;
 }
 
 window#waybar {
-  background-color: rgba(0, 0, 0, 0);
-  border-radius: 13px;
-  transition-property: background-color;
-  transition-duration: 0.5s;
+  background: transparent;
+  color: @text;
 }
 
-/* button { */
-/*   Use box-shadow instead of border so the text isn't offset */
-/*   box-shadow: inset 0 -3px transparent; */
-/*   Avoid rounded borders under each button name */
-/*   border: none; */
-/*   border-radius: 0; */
-/* } */
+/* The three blocks: like an inactive window (dark background, 2px border) */
+.modules-left,
+.modules-center,
+.modules-right {
+  background: alpha(@base, 0.9);
+  border: 2px solid @overlay;
+  padding: 2px 6px;
+}
 
-/* https://github.com/Alexays/Waybar/wiki/FAQ#the-workspace-buttons-have-a-strange-hover-effect */
-/* button:hover { */
-/*   background: inherit; */
-/*   box-shadow: inset 0 -3px #ffffff; */
-/* } */
+#window,
+#pulseaudio,
+#network,
+#battery,
+#custom-notification,
+#clock {
+  padding: 0 8px;
+  color: @text;
+}
 
-/* you can set a style on hover for any module like this */
-/* #pulseaudio:hover { */
-/*   background-color: @surface; */
-/* } */
+#clock {
+  font-weight: bold;
+}
 
-/* #workspaces button { */
-/*   padding: 0 5px; */
-/*   background-color: transparent; */
-/*   color: @text; */
-/* } */
-/**/
-/* #workspaces button:hover { */
-/*   background: rgba(0, 0, 0, 0.2); */
-/* } */
-/**/
-/* #workspaces button.focused { */
-/*   background-color: @subtle; */
-/*   box-shadow: inset 0 -3px @text; */
-/* } */
-/**/
-/* #workspaces button.urgent { */
-/*   background-color: #eb4d4b; */
-/* } */
-
+/* Workspaces: plain numbers, the active one underlined in iris */
 #workspaces button {
+  padding: 0 6px;
   color: @muted;
-  margin-right: 5px;
-  padding-right: 0px;
-  padding-left: 0px;
+  background: transparent;
+  border-bottom: 2px solid transparent;
+}
+
+#workspaces button:hover {
+  color: @text;
+  background: transparent;
+  box-shadow: none;
 }
 
 #workspaces button.active {
   color: @text;
+  border-bottom: 2px solid @iris;
 }
-
-/* #workspaces button.focused { */
-/*   color: #a6adc8; */
-/*   background: #eba0ac; */
-/*   border-radius: 13px; */
-/* } */
-
-/* #workspaces button.persistent { */
-/*   color: #f9e2af; */
-/* } */
-
-/* #workspaces button.empty { */
-/*   color: #313244; */
-/* } */
-
-/* #workspaces button.active, */
-/* #workspaces button.visible { */
-/*   color: @text; */
-/* } */
 
 #workspaces button.urgent {
   color: @love;
 }
 
-#mode {
-  background-color: #64727d;
-  box-shadow: inset 0 -3px #ffffff;
-}
-
-#clock,
-#battery,
-#cpu,
-#memory,
-#temperature,
-#network,
-#pulseaudio {
-  padding: 0 10px;
-}
-
-#pulseaudio {
-  color: @love;
-}
-
-#network {
+#battery.warning:not(.charging) {
   color: @gold;
 }
 
-#temperature {
-  color: @pine;
-}
-
-#battery {
-  color: @foam;
-}
-
-#clock {
-  color: @iris;
-}
-
-#window {
-  color: @text;
-}
-
-.modules-right,
-.modules-left,
-.modules-center {
-  background-color: @base;
-  color: @text;
-  border-radius: 15px;
-}
-
-.modules-right {
-  padding: 0 10px;
-}
-
-.modules-left {
-  padding: 0 20px;
-}
-
-.modules-center {
-  padding: 0 10px;
-}
-
-#battery.charging,
-#battery.plugged {
-  color: @pine;
-}
-
-@keyframes blink {
-  to {
-    color: #000000;
-  }
-}
-
-/* Using steps() instead of linear as a timing function to limit cpu usage */
 #battery.critical:not(.charging) {
-  background-color: #f53c3c;
-  color: #ffffff;
-  animation-name: blink;
-  animation-duration: 0.5s;
-  animation-timing-function: steps(12);
-  animation-iteration-count: infinite;
-  animation-direction: alternate;
+  color: @love;
 }
 
-label:focus {
-  background-color: #000000;
-}
-
-#pulseaudio.muted {
+#pulseaudio.muted,
+#network.disconnected {
   color: @muted;
+}
+
+tooltip {
+  background: @base;
+  border: 2px solid @iris;
+}
+
+tooltip label {
+  color: @text;
 }
