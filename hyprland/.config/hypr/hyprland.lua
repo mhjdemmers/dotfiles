@@ -258,6 +258,24 @@ hl.bind("XF86AudioPrev",  hl.dsp.exec_cmd("playerctl previous"),   { locked = tr
 ---- WINDOWS AND WORKSPACES ----
 --------------------------------
 
+-- Settings-style apps open as a centered floating window (initial size only; resize freely).
+-- Find an app's class with `hyprctl clients` and add it to the list.
+local settings_apps = table.concat({
+    "waypaper",
+    "org\\.pulseaudio\\.pavucontrol",
+    "blueman-manager",
+    "nm-connection-editor",
+    "nwg-look",
+    "qt5ct", "qt6ct",
+    "xdg-desktop-portal-gtk",   -- file pickers
+}, "|")
+hl.window_rule({
+    name   = "float-settings-apps",
+    match  = { class = "^(" .. settings_apps .. ")$" },
+    float  = true,
+    center = true,
+    size   = { "(monitor_w*0.6)", "(monitor_h*0.6)" },
+})
 hl.window_rule({ name = "float-volume-control", match = { title = "^(Volume Control)$" }, float = true })
 -- Workspaces: 1 = code (terminal/editor, by habit), 2 = browser, 3 = Obsidian, 4 = Claude
 hl.window_rule({ name = "firefox-on-2",         match = { class = "^(firefox)$" },              workspace = "2" })
