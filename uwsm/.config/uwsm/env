@@ -1,0 +1,5 @@
+# Environment for the uwsm-managed Hyprland session (read by every app, not just shells).
+
+# Use the gcr ssh-agent (from gnome-keyring), so apps like Obsidian can use the
+# unlocked SSH key instead of asking for the passphrase on every git pull/push.
+export SSH_AUTH_SOCK="$XDG_RUNTIME_DIR/gcr/ssh"
