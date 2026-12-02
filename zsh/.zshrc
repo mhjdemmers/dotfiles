@@ -52,7 +52,8 @@ fi
 alias venv='source .venv/bin/activate'
 
 # ---------- ssh keys ----------
-command -v keychain >/dev/null && eval "$(keychain --eval --quiet id_ed25519 id_rsa 2>/dev/null)"
+# ssh-agent now runs as a systemd user service, see the "SSH agent" section in the README
+# command -v keychain >/dev/null && eval "$(keychain --eval --quiet id_ed25519 id_rsa 2>/dev/null)"
 
 # ---------- aliases ----------
 alias vim=nvim
