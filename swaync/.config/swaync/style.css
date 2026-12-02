@@ -1,0 +1,40 @@
+/* swaync in Rosé Pine, styled like rofi and the lock screen.
+   Loaded on top of swaync's own style, so only colors, font, border and rounding change here. */
+
+:root {
+  --cc-bg: rgba(25, 23, 36, 0.95);              /* base */
+
+  --noti-border-color: #c4a7e7;                 /* iris */
+  --noti-bg: 31, 29, 46;                        /* surface */
+  --noti-bg-alpha: 0.95;
+  --noti-bg-darker: #191724;                    /* base */
+  --noti-bg-hover: #26233a;                     /* overlay */
+  --noti-bg-focus: rgba(64, 61, 82, 0.6);       /* highlight med */
+  --noti-close-bg: #26233a;                     /* overlay */
+  --noti-close-bg-hover: #403d52;               /* highlight med */
+
+  --text-color: #e0def4;                        /* text */
+  --text-color-disabled: #6e6a86;               /* muted */
+
+  --bg-selected: #c4a7e7;                       /* iris */
+
+  --border: 2px solid var(--noti-border-color);
+  --border-radius: 10px;
+
+  --font-size-body: 14px;
+  --font-size-summary: 15px;
+}
+
+* {
+  font-family: "Red Hat Display";
+}
+
+/* Notification center panel gets the same iris border as the popups */
+.control-center {
+  border: var(--border);
+}
+
+/* Urgent notifications get a love (red) border */
+.notification-row .notification-background .notification.critical {
+  border-color: #eb6f92;
+}

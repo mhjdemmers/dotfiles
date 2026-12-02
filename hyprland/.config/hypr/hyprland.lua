@@ -59,14 +59,14 @@ hl.env("HYPRCURSOR_THEME", "rose-pine-hyprcursor")
 
 hl.config({
     general = {
-        gaps_in  = 5,
-        gaps_out = 10,
+        gaps_in  = 2,
+        gaps_out = 4,
 
         border_size = 2,
 
         col = {
-            active_border   = { colors = { c.rose, c.pine, c.love, c.iris }, angle = 90 },
-            inactive_border = c.muted,
+            active_border   = c.iris,
+            inactive_border = c.overlay,
         },
 
         resize_on_border = true,
@@ -76,14 +76,14 @@ hl.config({
     },
 
     decoration = {
-        rounding       = 15,
+        rounding       = 0,
         rounding_power = 2,
 
         active_opacity   = 1.0,
         inactive_opacity = 1.0,
 
         shadow = {
-            enabled      = true,
+            enabled      = false,
             range        = 4,
             render_power = 3,
             color        = 0xee1a1a1a,
@@ -91,7 +91,7 @@ hl.config({
 
         blur = {
             enabled  = true,
-            size     = 3,
+            size     = 5,
             passes   = 2,
             vibrancy = 0.1696,
         },
@@ -197,6 +197,7 @@ hl.bind(mainMod .. " + C",      hl.dsp.exec_cmd([[hyprctl clients | grep -q 'cla
 
 -- Lock screen (the old config used an undefined $SUPER_SHIFT variable here, so this bind never worked)
 hl.bind(mainMod .. " + SHIFT + Z", hl.dsp.exec_cmd("hyprlock"))
+hl.bind(mainMod .. " + N",         hl.dsp.exec_cmd("swaync-client -t -sw")) -- notification center
 
 -- Screenshots with hyprshot
 hl.bind("Print",         hl.dsp.exec_cmd("hyprshot -m window"))
