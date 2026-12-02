@@ -1,4 +1,5 @@
-; Rosé Pine config for SilentSDDM, based on the catppuccin-mocha preset.
+; SilentSDDM config, based on the catppuccin-mocha preset. TEMPLATE: the `theme` command
+; turns this into theme.conf with the current colours; edit this file, not theme.conf.
 ; Options: https://github.com/uiriansan/SilentSDDM/wiki/Options
 ; Installed by install.sh in this folder.
 
@@ -16,7 +17,7 @@ padding-bottom = 0
 padding-left = 0
 background = "rose-pine-wallpaper.jpg"
 use-background-color = false
-background-color = "#191724"
+background-color = "{{bg}}"
 blur = 32
 brightness = 0.0
 saturation = 0.0
@@ -31,7 +32,7 @@ format = "hh:mm"
 font-family = "RedHatDisplay"
 font-size = 70
 font-weight = 900
-color = "#e0def4"
+color = "{{fg}}"
 
 [LockScreen.Date]
 display = true
@@ -40,7 +41,7 @@ locale = "en_US"
 font-family = "RedHatDisplay"
 font-size = 14
 font-weight = 600
-color = "#e0def4"
+color = "{{fg}}"
 margin-top = -15
 
 [LockScreen.Message]
@@ -54,14 +55,14 @@ font-weight = 400
 display-icon = true
 icon = "enter.svg"
 icon-size = 16
-color = "#e0def4"
+color = "{{fg}}"
 paint-icon = true
 spacing = 0
 
 [LoginScreen]
 background = "rose-pine-wallpaper.jpg"
 use-background-color = false
-background-color = "#191724"
+background-color = "{{bg}}"
 blur = 0
 brightness = 0.0
 saturation = 0.0
@@ -78,15 +79,15 @@ inactive-size = 80
 inactive-opacity = 0.35
 active-border-size = 0
 inactive-border-size = 0
-active-border-color = "#ebbcba"
-inactive-border-color = "#ebbcba"
+active-border-color = "{{accent_alt}}"
+inactive-border-color = "{{accent_alt}}"
 always-active = false
 
 [LoginScreen.LoginArea.Username]
 font-family = "RedHatDisplay"
 font-size = 16
 font-weight = 700
-color = "#e0def4"
+color = "{{fg}}"
 margin = 10
 
 [LoginScreen.LoginArea.PasswordInput]
@@ -97,27 +98,27 @@ font-family = "RedHatDisplay"
 font-size = 12
 icon = "password.svg"
 icon-size = 16
-content-color = "#e0def4"
-background-color = "#26233a"
+content-color = "{{fg}}"
+background-color = "{{bg_high}}"
 background-opacity = 1.0
 border-size = 0
-border-color = "#ebbcba"
+border-color = "{{accent_alt}}"
 border-radius-left = 0
 border-radius-right = 0
 margin-top = 10
 masked-character = "●"
 
 [LoginScreen.LoginArea.LoginButton]
-background-color = "#26233a"
+background-color = "{{bg_high}}"
 background-opacity = 1.0
-active-background-color = "#c4a7e7"
+active-background-color = "{{accent}}"
 active-background-opacity = 1.0
 icon = "arrow-right.svg"
 icon-size = 18
-content-color = "#c4a7e7"
-active-content-color = "#191724"
+content-color = "{{accent}}"
+active-content-color = "{{bg}}"
 border-size = 0
-border-color = "#ebbcba"
+border-color = "{{accent_alt}}"
 border-radius-left = 0
 border-radius-right = 0
 margin-left = 5
@@ -135,16 +136,16 @@ font-weight = 600
 font-size = 14
 icon-size = 30
 icon = "spinner.svg"
-color = "#e0def4"
+color = "{{fg}}"
 spacing = 5
 
 [LoginScreen.LoginArea.WarningMessage]
 font-family = "RedHatDisplay"
 font-size = 11
 font-weight = 400
-normal-color = "#e0def4"
-warning-color = "#f6c177"
-error-color = "#eb6f92"
+normal-color = "{{fg}}"
+warning-color = "{{yellow}}"
+error-color = "{{red}}"
 margin-top = 10
 
 [LoginScreen.MenuArea.Buttons]
@@ -164,15 +165,15 @@ item-spacing = 2
 padding = 5
 display-scrollbar = false
 margin = 5
-background-color = "#26233a"
+background-color = "{{bg_high}}"
 background-opacity = 1.0
-active-option-background-color = "#403d52"
+active-option-background-color = "{{bg_sel}}"
 active-option-background-opacity = 1.0
-content-color = "#e0def4"
-active-content-color = "#c4a7e7"
+content-color = "{{fg}}"
+active-content-color = "{{accent}}"
 font-family = "RedHatDisplay"
 border-size = 0
-border-color = "#ebbcba"
+border-color = "{{accent_alt}}"
 font-size = 11
 icon-size = 16
 
@@ -185,11 +186,11 @@ popup-align = "center"
 display-session-name = false
 button-width = -1
 popup-width = 200
-background-color = "#c4a7e7"
+background-color = "{{accent}}"
 background-opacity = 0.0
 active-background-opacity = 1.0
-content-color = "#e0def4"
-active-content-color = "#191724"
+content-color = "{{fg}}"
+active-content-color = "{{bg}}"
 border-size = 0
 font-size = 10
 icon-size = 16
@@ -202,11 +203,11 @@ popup-direction = "up"
 popup-align = "center"
 popup-width = 180
 display-layout-name = false
-background-color = "#c4a7e7"
+background-color = "{{accent}}"
 background-opacity = 0.0
 active-background-opacity = 1.0
-content-color = "#e0def4"
-active-content-color = "#191724"
+content-color = "{{fg}}"
+active-content-color = "{{bg}}"
 border-size = 0
 font-size = 10
 icon = "language.svg"
@@ -216,11 +217,11 @@ icon-size = 16
 display = true
 position = "bottom-center"
 index = 0
-background-color = "#c4a7e7"
+background-color = "{{accent}}"
 background-opacity = 0.0
 active-background-opacity = 1.0
-content-color = "#e0def4"
-active-content-color = "#191724"
+content-color = "{{fg}}"
+active-content-color = "{{bg}}"
 border-size = 0
 icon = "keyboard.svg"
 icon-size = 16
@@ -232,11 +233,11 @@ index = 0
 popup-direction = "up"
 popup-align = "center"
 popup-width = 100
-background-color = "#c4a7e7"
+background-color = "{{accent}}"
 background-opacity = 0.0
 active-background-opacity = 1.0
-content-color = "#e0def4"
-active-content-color = "#191724"
+content-color = "{{fg}}"
+active-content-color = "{{bg}}"
 border-size = 0
 icon = "power.svg"
 icon-size = 16
@@ -245,26 +246,26 @@ icon-size = 16
 scale = 1.0
 position = "login"
 start-hidden = true
-background-color = "#26233a"
+background-color = "{{bg_high}}"
 background-opacity = 0.15
-key-content-color = "#e0def4"
-key-color = "#26233a"
+key-content-color = "{{fg}}"
+key-color = "{{bg_high}}"
 key-opacity = 1.0
-key-active-background-color = "#403d52"
+key-active-background-color = "{{bg_sel}}"
 key-active-opacity = 1.0
-selection-background-color = "#e0def4"
-selection-content-color = "#191724"
-primary-color = "#c4a7e7"
+selection-background-color = "{{fg}}"
+selection-content-color = "{{bg}}"
+primary-color = "{{accent}}"
 border-size = 0
-border-color = "#ebbcba"
+border-color = "{{accent_alt}}"
 restrict-input = "none"
 
 [Tooltips]
 enable = true
 font-family = "RedHatDisplay"
 font-size = 11
-content-color = "#e0def4"
-background-color = "#26233a"
+content-color = "{{fg}}"
+background-color = "{{bg_high}}"
 background-opacity = 1.0
 border-radius = 0
 disable-user = false

@@ -1,0 +1,31 @@
+# Kanagawabones: the zenbones variant inspired by Kanagawa (github.com/zenbones-theme/zenbones.nvim)
+name = "Kanagawabones"
+
+[colors]
+bg         = "#1f1f28"
+bg_alt     = "#2a2a37"
+bg_high    = "#363644"
+bg_sel     = "#49473e"
+fg         = "#ddd8bb"
+fg_muted   = "#727169"
+fg_subtle  = "#a8a48d"
+accent     = "#e6c384"  # wood (yellow)
+accent_alt = "#98bc6d"  # leaf (green)
+red        = "#e46a78"
+yellow     = "#e5c283"
+green      = "#98bc6d"
+cyan       = "#7eb3c9"
+blue       = "#7eb3c9"
+magenta    = "#957fb8"
+
+[terminal]
+cursor    = "#e6e0c2"
+selection = "#49473e"
+ansi = [
+  "#1f1f28", "#e46a78", "#98bc6d", "#e5c283", "#7eb3c9", "#957fb8", "#7eb3c9", "#ddd8bb",
+  "#3c3c51", "#ec818c", "#9ec967", "#f1c982", "#7bc2df", "#a98fd2", "#7bc2df", "#a8a48d",
+]
+
+# No built-in Ghostty or Vicinae theme: those get generated from the colours above
+[apps]
+nvim = "kanagawabones"  # from the zenbones.nvim plugin

@@ -1,0 +1,35 @@
+# Rosé Pine (main): https://rosepinetheme.com/palette
+name = "Rosé Pine"
+
+# Colour roles used by every app config (see theme/.local/bin/theme)
+[colors]
+bg         = "#191724"  # base: main background
+bg_alt     = "#1f1d2e"  # surface: panels, cards
+bg_high    = "#26233a"  # overlay: inputs, inactive borders
+bg_sel     = "#403d52"  # highlight med: selected rows
+fg         = "#e0def4"  # text
+fg_muted   = "#6e6a86"  # muted: inactive, disabled
+fg_subtle  = "#908caa"  # subtle: placeholders
+accent     = "#c4a7e7"  # iris: borders, active things
+accent_alt = "#ebbcba"  # rose: search match highlights
+red        = "#eb6f92"  # love
+yellow     = "#f6c177"  # gold
+green      = "#31748f"  # pine
+cyan       = "#9ccfd8"  # foam
+blue       = "#31748f"  # pine
+magenta    = "#c4a7e7"  # iris
+
+# Terminal colours (generated Ghostty theme, unless [apps].ghostty names a built-in one)
+[terminal]
+cursor    = "#524f67"
+selection = "#403d52"
+ansi = [
+  "#26233a", "#eb6f92", "#31748f", "#f6c177", "#9ccfd8", "#c4a7e7", "#ebbcba", "#e0def4",
+  "#6e6a86", "#eb6f92", "#31748f", "#f6c177", "#9ccfd8", "#c4a7e7", "#ebbcba", "#e0def4",
+]
+
+# Built-in themes for apps that have this scheme themselves (better than generated ones)
+[apps]
+nvim    = "rose-pine"   # colorscheme name
+ghostty = "Rose Pine"   # Ghostty built-in theme
+vicinae = "rose-pine"   # Vicinae built-in theme

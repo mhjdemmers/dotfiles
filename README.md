@@ -9,6 +9,7 @@ Clone into your home folder and stow everything:
 
     git clone https://github.com/mhjdemmers/dotfiles ~/dotfiles
     cd ~/dotfiles
+    theme/.local/bin/theme rose-pine   # generate the colour files first (see Themes)
     stow */
 
 Stow refuses to overwrite existing files. If Hyprland already generated a default
@@ -29,15 +30,39 @@ Terminal and tools: `ghostty zsh tmux zellij neovim yazi lazygit fzf fd ripgrep 
 
 Fonts: `ttf-jetbrains-mono-nerd`. All waybar icons come from this font, so no Font Awesome is needed.
 
+## Themes
+
+All colours come from one file per scheme in `system/themes/` (`rose-pine.toml`,
+`kanagawabones.toml`). The `theme` command turns the scheme into each app's colour file
+and reloads what it can:
+
+    stow --no-folding theme
+    theme                  # list schemes, * marks the current one
+    theme kanagawabones    # switch
+    theme rose-pine --login   # also update the login screen (sudo)
+
+Ghostty needs Ctrl+Shift+, and Neovim a restart; the rest switches live.
+
+The generated files are not tracked (see `.gitignore`), so on a fresh install run
+`theme <scheme>` before stowing hyprland, hyprlock, waybar, rofi, swaync, ghostty and nvim.
+Edit the templates (`waybar/config.in`, `swaync/style.css.in`, `system/sddm/theme.conf.in`),
+not the files generated from them.
+
+A new scheme is a copy of an existing `.toml` with new colours. Optional `[apps]` entries
+use an app's own theme instead of the generated colours: `nvim` (a colorscheme, plugin
+installed in `nvim/lua/colorscheme.lua`), `ghostty` (`ghostty +list-themes`) and
+`vicinae` (a built-in Vicinae theme).
+
 ## Login screen
 
-SDDM with the [SilentSDDM](https://github.com/uiriansan/SilentSDDM) theme in Rosé Pine colors.
+SDDM with the [SilentSDDM](https://github.com/uiriansan/SilentSDDM) theme in the current scheme's colors.
 `system/` is not a stow package (its files go to `/etc` and `/usr/share`); install it with:
 
     yay -S sddm-silent-theme
     ~/dotfiles/system/sddm/install.sh
 
-Re-run `install.sh` after a `sddm-silent-theme` update, or to change the login wallpaper
+`install.sh` needs `system/sddm/theme.conf`, so run `theme <scheme>` first (see Themes).
+Re-run it after a `sddm-silent-theme` update, or to change the login wallpaper
 (`install.sh path/to/image`).
 
 ## Launcher
@@ -71,9 +96,7 @@ Add `AddKeysToAgent yes` to `~/.ssh/config` so the key stays in the agent after 
 
 ## Notes
 
-- `hyprland.lua` uses the Lua config format (Hyprland 0.55+). Colors live in
-  `rose-pine.lua`; switch the `require` to `rose-pine-dawn` for the light theme.
-- `rose-pine.conf` / `rose-pine-dawn.conf` are still needed: hyprlock reads them.
+- `hyprland.lua` uses the Lua config format (Hyprland 0.55+).
 - The lock screen uses `~/.config/rofi/.current_wallpaper`, which waypaper
   writes when you pick a wallpaper. Pick one once after installing.
 - `hypridle.conf` targets the ThinkPad keyboard backlight (`tpacpi::kbd_backlight`).

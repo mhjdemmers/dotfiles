@@ -1,4 +1,6 @@
-/* rofi: Rosé Pine, styled like the login and lock screens. */
+/* rofi, styled like the login and lock screens. Colours come from colors.rasi,
+   which the `theme` command generates. */
+@import "colors.rasi"
 
 configuration {
     modi:                "drun,run,window";
@@ -10,22 +12,9 @@ configuration {
 }
 
 * {
-    base:          #191724;
-    surface:       #1f1d2e;
-    overlay:       #26233a;
-    muted:         #6e6a86;
-    subtle:        #908caa;
-    fg:            #e0def4;
-    love:          #eb6f92;
-    rose:          #ebbcba;
-    iris:          #c4a7e7;
-    highlight-med: #403d52;
-    gold:          #f6c177;
-    foam:          #9ccfd8;
-
     /* Colors of the "Apps" prompt, the text you type and the app list */
     prompt-color: @fg;
-    entry-color:  @iris;
+    entry-color:  @accent;
     list-color:   @fg;
 
     font:             "Red Hat Display 12";
@@ -40,8 +29,8 @@ window {
     width:            600px;
     border-radius:    0px;
     border:           2px solid;
-    border-color:     @iris;
-    background-color: @base;
+    border-color:     @accent;
+    background-color: @bg;
 }
 
 mainbox {
@@ -53,7 +42,7 @@ mainbox {
 /* Search field, like the password field on the lock screen */
 inputbar {
     children:         [ prompt, entry ];
-    background-color: @overlay;
+    background-color: @bg-high;
     border-radius:    0px;
     padding:          10px 14px;
     spacing:          10px;
@@ -68,7 +57,7 @@ entry {
     expand:            true;
     text-color:        @entry-color;
     placeholder:       "Search";
-    placeholder-color: @subtle;
+    placeholder-color: @fg-subtle;
 }
 
 listview {
@@ -94,7 +83,6 @@ element-icon {
 
 element-text {
     vertical-align:   0.5;
-    highlight:        bold #ebbcba;
     cursor:           inherit;
 }
 
@@ -105,20 +93,20 @@ element alternate.normal {
 }
 
 element selected.normal {
-    background-color: @highlight-med;
+    background-color: @bg-sel;
     text-color:       @list-color;
 }
 
 element normal.urgent,
 element alternate.urgent,
 element selected.urgent {
-    text-color: @love;
+    text-color: @red;
 }
 
 element normal.active,
 element alternate.active,
 element selected.active {
-    text-color: @iris;
+    text-color: @accent;
 }
 
 element-icon, element-text {
@@ -127,7 +115,7 @@ element-icon, element-text {
 }
 
 message {
-    background-color: @overlay;
+    background-color: @bg-high;
     border-radius:    0px;
     padding:          10px 14px;
 }

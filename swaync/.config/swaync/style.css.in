@@ -1,0 +1,41 @@
+/* swaync, styled like rofi and the lock screen. TEMPLATE: the `theme` command turns this
+   into style.css with the current colours; edit this file, not style.css.
+   Loaded on top of swaync's own style, so only colors, font, border and rounding change here. */
+
+:root {
+  --cc-bg: rgba({{bg_rgb}}, 0.95);
+
+  --noti-border-color: {{accent}};
+  --noti-bg: {{bg_alt_rgb}};
+  --noti-bg-alpha: 0.95;
+  --noti-bg-darker: {{bg}};
+  --noti-bg-hover: {{bg_high}};
+  --noti-bg-focus: rgba({{bg_sel_rgb}}, 0.6);
+  --noti-close-bg: {{bg_high}};
+  --noti-close-bg-hover: {{bg_sel}};
+
+  --text-color: {{fg}};
+  --text-color-disabled: {{fg_muted}};
+
+  --bg-selected: {{accent}};
+
+  --border: 2px solid var(--noti-border-color);
+  --border-radius: 0px;
+
+  --font-size-body: 14px;
+  --font-size-summary: 15px;
+}
+
+* {
+  font-family: "Red Hat Display";
+}
+
+/* Notification center panel gets the same iris border as the popups */
+.control-center {
+  border: var(--border);
+}
+
+/* Urgent notifications get a red border */
+.notification-row .notification-background .notification.critical {
+  border-color: {{red}};
+}

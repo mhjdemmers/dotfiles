@@ -1,0 +1,100 @@
+{
+  "layer": "top",
+  "position": "top",
+  "margin-top": 4,
+  "margin-left": 4,
+  "margin-right": 4,
+  "spacing": 0,
+  "modules-left": [
+    "hyprland/window"
+  ],
+  "modules-center": [
+    "hyprland/workspaces"
+  ],
+  "modules-right": [
+    "pulseaudio",
+    "network",
+    "battery",
+    "custom/notification",
+    "clock"
+  ],
+  "hyprland/window": {
+    "format": "{}",
+    "max-length": 60,
+    "rewrite": {
+      "": "Mareno"
+    },
+    "separate-outputs": true
+  },
+  "hyprland/workspaces": {
+    "format": "{name}",
+    "on-click": "activate",
+    "sort-by-number": true,
+    "persistent-workspaces": {
+      "*": 4
+    }
+  },
+  "clock": {
+    "format": "<span color='{{accent}}'></span>  {:%H:%M}",
+    "format-alt": "<span color='{{accent}}'></span>  {:%a %d %b %H:%M}",
+    "tooltip-format": "<tt><small>{calendar}</small></tt>"
+  },
+  "battery": {
+    "states": {
+      "warning": 30,
+      "critical": 15
+    },
+    "format": "{icon}  {capacity}%",
+    "format-charging": "<span color='{{accent}}'>󰂄</span>  {capacity}%",
+    "format-plugged": "<span color='{{accent}}'></span>  {capacity}%",
+    "format-alt": "{icon}  {time}",
+    "format-icons": [
+      "<span color='{{accent}}'></span>",
+      "<span color='{{accent}}'></span>",
+      "<span color='{{accent}}'></span>",
+      "<span color='{{accent}}'></span>",
+      "<span color='{{accent}}'></span>"
+    ]
+  },
+  "network": {
+    "format-wifi": "<span color='{{accent}}'></span>  {signalStrength}%",
+    "format-ethernet": "<span color='{{accent}}'>󰈀</span>  {ipaddr}",
+    "format-linked": "<span color='{{accent}}'>󰈀</span>  no ip",
+    "format-disconnected": "<span color='{{accent}}'>󰖪</span>  offline",
+    "tooltip-format": "{essid} {ifname} {ipaddr}",
+    "on-click": "nm-connection-editor"
+  },
+  "pulseaudio": {
+    "format": "{icon}  {volume}%",
+    "format-muted": "<span color='{{accent}}'>󰝟</span>  muted",
+    "format-icons": {
+      "headphone": "<span color='{{accent}}'></span>",
+      "default": [
+        "<span color='{{accent}}'></span>",
+        "<span color='{{accent}}'></span>",
+        "<span color='{{accent}}'></span>"
+      ]
+    },
+    "on-click": "pavucontrol"
+  },
+  "custom/notification": {
+    "tooltip": false,
+    "format": "{icon}",
+    "return-type": "json",
+    "escape": true,
+    "format-icons": {
+      "notification": "<span color='{{accent}}'>󰂚</span>",
+      "none": "<span color='{{accent}}'></span>",
+      "dnd-notification": "<span color='{{accent}}'></span>",
+      "dnd-none": "<span color='{{accent}}'></span>",
+      "inhibited-notification": "<span color='{{accent}}'>󰂚</span>",
+      "inhibited-none": "<span color='{{accent}}'></span>",
+      "dnd-inhibited-notification": "<span color='{{accent}}'></span>",
+      "dnd-inhibited-none": "<span color='{{accent}}'></span>"
+    },
+    "exec-if": "which swaync-client",
+    "exec": "swaync-client -swb",
+    "on-click": "swaync-client -t -sw",
+    "on-click-right": "swaync-client -d -sw"
+  }
+}
