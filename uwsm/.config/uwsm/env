@@ -7,3 +7,7 @@ export SSH_AUTH_SOCK="$XDG_RUNTIME_DIR/ssh-agent.socket"
 # When an app without a terminal needs the SSH key, ask for the passphrase in rofi
 # (askpass/.local/bin/ssh-askpass-rofi). Terminals keep asking in the terminal itself.
 export SSH_ASKPASS="$HOME/.local/bin/ssh-askpass-rofi"
+
+# Default editor for apps that open one (git, zellij, ...)
+export EDITOR=nvim
+export VISUAL=nvim

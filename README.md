@@ -97,7 +97,7 @@ Add `AddKeysToAgent yes` to `~/.ssh/config` so the key stays in the agent after 
 ## Notes
 
 - `hyprland.lua` uses the Lua config format (Hyprland 0.55+).
-- The lock screen uses `~/.config/rofi/.current_wallpaper`, which waypaper
-  writes when you pick a wallpaper. Pick one once after installing.
+- The desktop (hyprpaper) and lock screen (hyprlock) both use `~/.cache/current_wallpaper`,
+  which waypaper writes when you pick a wallpaper. Pick one once after installing.
 - `hypridle.conf` targets the ThinkPad keyboard backlight (`tpacpi::kbd_backlight`).
   Check the name on other laptops with `brightnessctl -l`.

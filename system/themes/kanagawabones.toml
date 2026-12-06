@@ -28,4 +28,4 @@ ansi = [
 
 # No built-in Ghostty or Vicinae theme: those get generated from the colours above
 [apps]
-nvim = "kanagawabones"  # from the zenbones.nvim plugin
+nvim = "kanagawa-wave"  # kanagawa.nvim; kanagawabones itself is too muted for code

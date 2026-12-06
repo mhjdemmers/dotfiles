@@ -29,7 +29,8 @@ return {
 
       -- Useful status updates for LSP.
       -- NOTE: `opts = {}` is the same as calling `require('fidget').setup({})`
-      { 'j-hui/fidget.nvim', opts = {} },
+      -- pyright reports progress on every keystroke; hide it (errors still show as diagnostics)
+      { 'j-hui/fidget.nvim', opts = { progress = { ignore = { 'pyright' } } } },
 
       -- Allows extra capabilities provided by nvim-cmp
       'hrsh7th/cmp-nvim-lsp',

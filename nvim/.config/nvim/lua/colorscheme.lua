@@ -15,6 +15,14 @@ return {
     end,
   },
 
+  -- Kanagawa (wave/dragon/lotus): same palette as kanagawabones, but colourful syntax
+  {
+    'rebelot/kanagawa.nvim',
+    lazy = false,
+    priority = 1001,
+    opts = { transparent = true },
+  },
+
   {
     'rose-pine/neovim',
     priority = 1000, -- Load before all the other start plugins.

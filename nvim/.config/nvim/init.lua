@@ -577,6 +577,7 @@ require('lazy').setup({
         'json',
         'css',
         'regex',
+        'python',
       }
 
       -- Start treesitter highlighting and indent for every filetype that has a parser.
