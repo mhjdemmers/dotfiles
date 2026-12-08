@@ -115,7 +115,7 @@ return {
     -- Find file searches ~/Repos and ~/dotfiles; hidden = true because dotfiles live in .config folders
     dashboard.section.buttons.val = {
       dashboard.button('e', '  > New file', ':ene <BAR> startinsert <CR>'),
-      dashboard.button('w', '󰋚  > Sessions', ':SessionSearch<CR>'),
+      dashboard.button('w', '󰋚  > Sessions', ':AutoSession search<CR>'),
       dashboard.button('f', '󰈞  > Find file', ":lua require('telescope.builtin').find_files { search_dirs = { '~/Repos', '~/dotfiles' }, hidden = true, file_ignore_patterns = { '%.git/' } }<CR>"),
       dashboard.button('r', '  > Recent', ':Telescope oldfiles<CR>'),
       dashboard.button('s', '  > Settings', ':e $MYVIMRC | :cd %:p:h | split . | wincmd k | pwd<CR>'),

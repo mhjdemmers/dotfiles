@@ -2,9 +2,9 @@ return {
   'rmagatti/auto-session',
   lazy = false,
   keys = {
-    { '<leader>wr', '<cmd>SessionSearch<CR>', desc = 'Search session' },
-    { '<leader>ws', '<cmd>SessionSave<CR>', desc = 'Save session' },
-    { '<leader>wt', '<cmd>SessionToggleAutoSave<CR>', desc = 'Toggle session autosave' },
+    { '<leader>wr', '<cmd>AutoSession search<CR>', desc = 'Search session' },
+    { '<leader>ws', '<cmd>AutoSession save<CR>', desc = 'Save session' },
+    { '<leader>wt', '<cmd>AutoSession toggle<CR>', desc = 'Toggle session autosave' },
   },
   ---enables autocomplete for opts
   ---@module "auto-session"
